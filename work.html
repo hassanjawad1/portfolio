@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work — Jawad Ahmed</title>
+<meta name="description" content="Projects, hackathons, and professional experience — Jawad Ahmed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="dot"></span>JAWAD.AHMED / AI-DEV</a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="research.html">Research</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="nav-cta" href="contact.html">Contact</a>
+    <button class="burger" id="burger" aria-label="Toggle menu"><span></span></button>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a href="research.html">Research</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page-hero">
+    <div class="eyebrow"><span class="bracket">[</span>PROJECTS · HACKATHONS · EXPERIENCE<span class="bracket">]</span></div>
+    <h1 class="page-title">Work</h1>
+    <p class="page-sub">Things I've built, shipped, and shown up for — AI projects, hackathon builds, and the roles that got me here.</p>
+  </div>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">01</span>
+        <h2>AI Projects</h2>
+        <span class="section-note">8 projects</span>
+      </div>
+
+      <div class="filter-row">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="agentic">Agentic AI</button>
+        <button class="filter-btn" data-filter="cv">Computer Vision</button>
+        <button class="filter-btn" data-filter="nlp">NLP</button>
+        <button class="filter-btn" data-filter="classification">Classification</button>
+        <button class="filter-btn" data-filter="recommendation">Recommendation</button>
+        <button class="filter-btn" data-filter="summarization">Summarization</button>
+      </div>
+
+      <div class="proj-grid">
+
+        <div class="proj-card" data-cat="agentic">
+          <div class="proj-top"><span class="proj-cat">Agentic AI</span>
+            <a class="proj-link" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <h3 class="proj-title">Agentic AI Performance Coach</h3>
+          <p class="proj-desc">A multi-agent coaching system orchestrated with LangGraph. Analyzes Google Calendar data alongside physiological metrics, delivers real-time coaching over WhatsApp, and keeps long-term user memory in SQLite.</p>
+          <div class="tag-row"><span class="tag">LangGraph</span><span class="tag">FastAPI</span><span class="tag">SQLite</span><span class="tag">Twilio WhatsApp API</span></div>
+        </div>
+
+        <div class="proj-card" data-cat="cv">
+          <div class="proj-top"><span class="proj-cat">Computer Vision · NLP</span>
+            <a class="proj-link" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <h3 class="proj-title">HandCode AI</h3>
+          <p class="proj-desc">Final year project: real-time handwritten-code execution. Google Gemini extracts and corrects handwritten Python; a secure in-browser Pyodide sandbox runs it live with batch processing and PDF reporting via Supabase.</p>
+          <div class="tag-row"><span class="tag">React</span><span class="tag">Supabase</span><span class="tag">Gemini AI</span><span class="tag">Pyodide</span></div>
+        </div>
+
+        <div class="proj-card" data-cat="classification">
+          <div class="proj-top"><span class="proj-cat">Classification</span>
+            <a class="proj-link" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <h3 class="proj-title">Neural English to Sindhi Translator</h3>
+          <p class="proj-desc">Built an English–Sindhi translator combining neural machine translation with a rule-based lookup layer for low-resource language pairs.</p>
+          <div class="tag-row"><span class="tag">NMT</span><span class="tag">Python</span><span class="tag">Rule-based NLP</span></div>
+        </div>
+
+        <div class="proj-card" data-cat="nlp">
+          <div class="proj-top"><span class="proj-cat">NLP</span>
+            <a class="proj-link" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <h3 class="proj-title">AI Chatbot Agents</h3>
+          <p class="proj-desc">Streamlit chatbot built on Groq and OpenAI models, with iterative prompt tuning for more reliable, on-topic responses.</p>
+          <div class="tag-row"><span class="tag">Streamlit</span><span class="tag">Groq</span><span class="tag">OpenAI</span></div>
+        </div>
+
+        <div class="proj-card" data-cat="recommendation">
+          <div class="proj-top"><span class="proj-cat">Recommendation</span>
+            <a class="proj-link" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <h3 class="proj-title">Anime Movie Recommender using LLMs</h3>
+          <p class="proj-desc">A recommendation engine powered by LLMs with a Gradio front end for interactive, conversational recommendations.</p>
+          <div class="tag-row"><span class="tag">LLMs</span><span class="tag">Gradio</span></div>
+        </div>
+
+        <div class="proj-card" data-cat="summarization">
+          <div class="proj-top"><span class="proj-cat">Summarization</span>
+            <a class="proj-link" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <h3 class="proj-title">AI Scientific Paper Summarizer</h3>
+          <p class="proj-desc">Summarizes research PDFs into digestible overviews using HuggingFace summarization pipelines.</p>
+          <div class="tag-row"><span class="tag">HuggingFace</span><span class="tag">Python</span><span class="tag">PDF Parsing</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="connector"><span class="seg"></span><span class="node"></span><span class="seg"></span></div></div>
+
+  <!-- HACKATHONS -->
+  <section id="hackathons">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">02</span>
+        <h2>Hackathons</h2>
+      </div>
+      <div class="hack-grid">
+        <div class="hack-card">
+          <div class="hack-year">2025</div>
+          <h3 class="hack-title">Co_Creator — GPT-5 Hackathon</h3>
+          <p class="hack-desc">Built EcoTrack, an AI-powered sustainability assistant, at the lablab.ai hackathon — delivering real-time eco-friendly tips, rewards, and voice-based interaction with a global team in one week.</p>
+        </div>
+        <div class="hack-card">
+          <div class="hack-year">2025</div>
+          <h3 class="hack-title">NeuraVia Hacks 2025</h3>
+          <p class="hack-desc">Developed an AI Disease Predictor for early health insights based on symptoms. Contributed to UI design and real-time AI integration, addressing healthcare accessibility challenges.</p>
+        </div>
+        <div class="hack-card">
+          <div class="hack-year">2024</div>
+          <h3 class="hack-title">HacktoberFest Hackathon</h3>
+          <p class="hack-desc">Contributed to multiple open-source projects during Hacktoberfest, merging PRs across data science and web development repos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="connector"><span class="seg"></span><span class="node"></span><span class="seg"></span></div></div>
+
+  <!-- FULL EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">03</span>
+        <h2>Experience</h2>
+        <span class="section-note">2023 — present</span>
+      </div>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">DEC 2025 — JUL 2026</div>
+          <h3 class="tl-role">AI Developer</h3>
+          <p class="tl-org">7ctech <span>· Karachi, Pakistan</span></p>
+          <ul>
+            <li>Designed, developed, and deployed multiple AI-driven services using FastAPI and Docker, supporting large-scale production workflows.</li>
+            <li>Built and maintained semantic search and recommendation systems; integrated LLM-based automation solutions and managed end-to-end deployment.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">NOV 2025 — DEC 2025</div>
+          <h3 class="tl-role">AI Developer Intern</h3>
+          <p class="tl-org">Chaloo Technologies <span>· Hyderabad, Pakistan</span></p>
+          <ul>
+            <li>Designed and developed an AI-powered customer support chatbot to automate user queries, vehicle booking guidance, and service information.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item current">
+          <div class="tl-dot"></div>
+          <div class="tl-date">SEP 2025 — PRESENT</div>
+          <h3 class="tl-role">Millennium Fellow — Class of 2025 <span class="badge-live"><span class="d"></span>Present</span></h3>
+          <p class="tl-org">United Nations Academic Impact &amp; Millennium Campus Network <span>· Global, Remote/Hybrid</span></p>
+          <ul>
+            <li>Represent the Millennium Fellowship at various forums, promoting its mission and values.</li>
+            <li>Collaborate with a diverse group of changemakers on projects aligned with the UN Sustainable Development Goals.</li>
+            <li>Lead initiatives focused on social, economic, and environmental impact locally and globally.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Leadership</span><span class="tag">Sustainable Development</span><span class="tag">Advocacy</span></div>
+        </div>
+
+        <div class="tl-item current">
+          <div class="tl-dot"></div>
+          <div class="tl-date">JUL 2025 — PRESENT</div>
+          <h3 class="tl-role">Innovation and Commercialization Intern <span class="badge-live"><span class="d"></span>Present</span></h3>
+          <p class="tl-org">Office of Research Innovation and Commercialization, Mehran UET <span>· Jamshoro, Pakistan</span></p>
+          <ul>
+            <li>Working on innovation development and commercialization projects, supporting engineering-driven business innovation.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">JUN 2024 — SEP 2024</div>
+          <h3 class="tl-role">Data Scientist Intern</h3>
+          <p class="tl-org">Bytewise Limited <span>· Remote</span></p>
+          <ul>
+            <li>Engaged in advanced data science projects, collaborating with industry experts to develop ML solutions.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Statistical Analysis</span><span class="tag">Python</span><span class="tag">R</span><span class="tag">SQL</span></div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">MAY 2024 — APR 2025</div>
+          <h3 class="tl-role">Member</h3>
+          <p class="tl-org">MUET ACM <span>· Part-time, Remote</span></p>
+          <ul>
+            <li>Organized technical sessions and workshops; coordinated event planning and logistics.</li>
+            <li>Volunteered in community outreach and fostered professional development within the chapter.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">FEB 2024 — MAY 2024</div>
+          <h3 class="tl-role">Data Specialist Intern</h3>
+          <p class="tl-org">Verge <span>· Hyderabad, Pakistan</span></p>
+          <ul>
+            <li>Built client dashboards using Power BI and Excel to improve customer satisfaction through transparent reporting.</li>
+            <li>Ensured data accuracy by implementing ETL processes and writing MySQL queries; presented detailed reports to stakeholders.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">OCT 2023 — DEC 2023</div>
+          <h3 class="tl-role">Data Analyst Intern</h3>
+          <p class="tl-org">Mehran University of Engineering and Technology <span>· Jamshoro, Pakistan</span></p>
+          <ul>
+            <li>Worked on MUET's Radar System database, extracting insights to support content development initiatives.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">JUL 2023 — AUG 2023</div>
+          <h3 class="tl-role">Data Analyst Intern</h3>
+          <p class="tl-org">Forage — KPMG Virtual Internship <span>· Remote</span></p>
+          <ul>
+            <li>Conducted data quality assessments and customer segmentation analysis; developed dashboards and data-driven presentations.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">JUN 2023 — JUL 2023</div>
+          <h3 class="tl-role">Radio Host Intern</h3>
+          <p class="tl-org">MUET FM 92.6 <span>· Jamshoro, Pakistan</span></p>
+          <ul>
+            <li>Hosted and presented on-air content, developing communication, storytelling, and broadcasting skills.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">JAN 2023 — DEC 2023</div>
+          <h3 class="tl-role">Marketing Director</h3>
+          <p class="tl-org">Delta Tech Info <span>· Full-time, Remote</span></p>
+          <ul>
+            <li>Led marketing strategy and brand management; directed promotional campaigns.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap contact-inner">
+    <div class="eyebrow"><span class="bracket">[</span>OPEN TO WORK<span class="bracket">]</span></div>
+    <h2 class="contact-title">Let's build something.</h2>
+    <p class="contact-desc">Open to AI engineering roles, research collaboration, and interesting agentic-systems problems.</p>
+    <div class="contact-links">
+      <a class="btn btn-primary" href="mailto:jawad.ahmed1613@gmail.com">jawad.ahmed1613@gmail.com</a>
+      <a class="btn btn-ghost" href="tel:+923173237613">+92 317-3237613</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Jawad Ahmed</span>
+      <div class="foot-nav">
+        <a href="index.html">Home</a><a href="work.html">Work</a><a href="research.html">Research</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

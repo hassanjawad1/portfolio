@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Jawad Ahmed</title>
+<meta name="description" content="Get in touch with Jawad Ahmed — AI Developer based in Karachi, Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="dot"></span>JAWAD.AHMED / AI-DEV</a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="research.html">Research</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="nav-cta" href="contact.html">Contact</a>
+    <button class="burger" id="burger" aria-label="Toggle menu"><span></span></button>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a href="research.html">Research</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page-hero">
+    <div class="eyebrow"><span class="bracket">[</span>GET IN TOUCH<span class="bracket">]</span></div>
+    <h1 class="page-title">Let's talk.</h1>
+    <p class="page-sub">Open to AI engineering roles, research collaboration, and interesting agentic-systems problems. I usually reply within a day or two.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <div class="contact-card">
+            <div class="k">EMAIL</div>
+            <a class="v" href="mailto:jawad.ahmed1613@gmail.com">jawad.ahmed1613@gmail.com</a>
+          </div>
+          <div class="contact-card">
+            <div class="k">PHONE</div>
+            <a class="v" href="tel:+923173237613">+92 317-3237613</a>
+          </div>
+          <div class="contact-card">
+            <div class="k">LOCATION</div>
+            <div class="v">Karachi, Pakistan</div>
+          </div>
+          <div class="contact-card">
+            <div class="k">ELSEWHERE</div>
+            <div class="v" style="display:flex; gap:16px; font-size:14px; margin-top:2px;">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener" style="text-decoration:none; border-bottom:1px dashed var(--line);">LinkedIn</a>
+              <a href="https://github.com/" target="_blank" rel="noopener" style="text-decoration:none; border-bottom:1px dashed var(--line);">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-card" id="contactForm" style="padding:28px;">
+          <div class="form-field">
+            <label for="cf-name">NAME</label>
+            <input type="text" id="cf-name" name="name" required placeholder="Your name">
+          </div>
+          <div class="form-field">
+            <label for="cf-email">EMAIL</label>
+            <input type="email" id="cf-email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="form-field">
+            <label for="cf-message">MESSAGE</label>
+            <textarea id="cf-message" name="message" rows="5" required placeholder="What's on your mind?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Message →</button>
+          <p style="font-family:var(--mono); font-size:11px; color:var(--ink-faint); margin:12px 0 0;">Opens your email client — no backend, no data stored.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-bottom" style="border-top:1px solid var(--line); padding-top:24px;">
+      <span>© 2026 Jawad Ahmed</span>
+      <div class="foot-nav">
+        <a href="index.html">Home</a><a href="work.html">Work</a><a href="research.html">Research</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
